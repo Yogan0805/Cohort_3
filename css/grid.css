@@ -1,0 +1,59 @@
+@font-face {
+    font-family: face;
+    src: url(./Nightcore\ Demo.ttf);
+}
+@font-face {
+    font-family: lala;
+    src: url(./Ndot-55.otf);
+}
+
+/* FLEX - 1dimensions 
+GRID - 2dimensions*/
+
+* {
+    margin : 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+        height: 100%;
+        width: 100%;
+}
+
+main{
+    background-color: rgb(29, 27, 27);
+    height: 100%;
+    width: 100%;
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-areas: "Top-center Top-center Top-center"
+    "Left-center center-bottom Right-center"
+    "Left-bottom center-bottom Right-center";
+}
+.Top-center{
+    background-color: aqua;
+    grid-area: Top-center;
+}
+.Left-center{
+    background-color: bisque;
+    grid-area: Left-center;
+}
+.Left-bottom{
+    background-color: aquamarine;
+    grid-area: Left-bottom;
+}
+.center-bottom{
+    background-color: rgb(111, 146, 147);
+    grid-area: center-bottom;
+}
+.Right-center{
+    background-color: chartreuse;
+    grid-area: Right-center;
+}
+.Right-bottom{
+    background-color: chocolate;
+    grid-area: Right_bottom;
+}

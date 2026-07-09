@@ -1,0 +1,264 @@
+@font-face {
+    font-family: face;
+    src: url(./Nightcore\ Demo.ttf);
+}
+@font-face {
+    font-family: lala;
+    src: url(./Ndot-55.otf);
+}
+
+@font-face {
+    font-family: laa;
+    src: url(./SamsungOne-400.woff2);
+}
+
+* {
+    margin : 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+        height: 100%;
+        width: 100%;
+        background:linear-gradient(to right,#ffffff 50%,#b92f2f 50%);
+
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    height: 10%;
+    font-family: laa;
+}
+
+.lef{
+    display: flex;
+    gap: 40px;
+    padding: 10px 10px;
+    align-items: center;
+}
+
+.right{
+    display: flex;
+    gap: 40px;
+    padding: 10px 40px;
+    align-items: center;
+    justify-content: space-around;
+    color: white;
+}
+
+.right h4{
+    color: #ffffff;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.right h4:hover {
+    opacity: 0.7;
+}
+
+.search{
+    display: flex;
+    align-items: center;
+    gap:10px;
+    background:#f7f7f7;
+    padding:12px 20px;
+    border-radius:30px;
+    font-size: 14px;
+    width: 300px;
+}
+.search input{
+    border: none;
+    background-color: #f7f7f7;
+}
+
+.search img{
+    height: 18px;
+    width: 18px;
+}
+
+.search img{
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+main{
+    display: flex;
+    height: 90vh;
+}
+
+.left{
+    width: 40%;
+    display: flex;
+    align-items: center;
+    padding: 50px;
+    gap: 70px;
+}
+
+.middle{
+    width: 20%;
+    position: relative;
+    overflow: visible;
+}
+
+.mright{
+    width: 40%;
+    color: #ffffff; 
+    padding: 60px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+}
+
+.left h1{
+    writing-mode: vertical-rl;
+    font-family: cursive;
+    transform: rotate(180deg);
+    font-style: oblique;
+    font-size: 50px;
+    font-weight: 400;
+}
+
+.opt ul {
+    list-style: disc;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.opt li {
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 12px;
+}
+
+.opt li span {
+    font-weight: 700;
+    font-size: 14px;
+    color: #c13333; 
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.middle img:first-of-type{
+    position: absolute;
+    height: 90vh;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 0;
+    z-index: 2;
+
+}
+
+.middle img:last-of-type{
+    position: absolute;
+    height: 40vh;
+    width: 15vw;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 32vh;
+    z-index: 3;
+}
+
+.mright h1:first-of-type{
+    font-size: 50px;
+    left: 50px;
+}
+
+.mright h1:last-of-type{
+    font-size: 25px;
+    color: rgb(202, 161, 96);
+}
+
+.mright button{
+    background-color: rgb(202, 161, 96);
+    width: 55%;
+    font-size: 18px;
+    font-family: laa;
+    border: none;
+    padding: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.sec{
+    display: flex;
+    gap: 50px;
+}
+
+.oh{
+    display: flex;
+    flex-direction: column;
+}
+
+.rig{
+    gap: 15px 25px;
+    margin-left: 20px ;
+}
+
+.rig img{
+    height: 40px;
+    gap: 15px 25px;
+}
+
+.toggles {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.toggle-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.toggle-item p {
+    font-size: 14px;
+    color: white;
+}
+
+.switch {
+    position: relative;
+    width: 44px;
+    height: 24px;
+    cursor: pointer;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    top: 0; left: 0;
+    right: 0; bottom: 0;
+    background: #c04040;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.slider::before {
+    content: "";
+    position: absolute;
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background: white;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.switch input:checked + .slider {
+    background: #d4a84b;
+}
+
+.switch input:checked + .slider::before {
+    transform: translateX(20px);
+}

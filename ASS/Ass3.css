@@ -1,0 +1,234 @@
+@font-face {
+    font-family: face;
+    src: url(./Nightcore\ Demo.ttf);
+}
+@font-face {
+    font-family: lala;
+    src: url(./Ndot-55.otf);
+}
+
+@font-face {
+    font-family: laa;
+    src: url(./SamsungOne-400.woff2);
+}
+
+* {
+    margin : 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+        height: 100%;
+        width: 100%;
+        background:black;
+        color: white;
+        font-family: serif;
+}
+
+header {
+    height: 15%;
+    display: flex;
+    flex-direction: column;   
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 900
+}
+
+.line {
+    width: 70px;
+    height: 1px;
+    background: orange;
+    display: block;
+}
+
+.symbol {
+    color: orange;
+    font-size: 18px;
+}
+/* Mid part-------------------------------------------------------------------------------------------------------------------------------------------------- */
+
+.drinks{
+    display: flex;
+    height: 45%;
+    gap: 15px;    
+}
+
+.card {
+    background: rgb(28, 28, 28);  
+    padding: 20px 15px;
+    width: 25%;   
+    border-radius: 16px;
+    position: relative;
+    display: flex;              
+    flex-direction: column;     
+    align-items: center;      
+}
+
+.card img{
+    height: 80%;
+    width: 90%;
+}
+
+.badge{
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    border: 1px solid rgb(255, 128, 0);
+    border-radius: 20px;
+    color:rgb(255, 128, 0);
+    padding: 4px 12px;
+    font-size: 12px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #aaa;
+    text-align: center;
+}
+
+.card p b {
+    color: white;
+    font-size: 16px;
+}
+
+.price b {
+    color: orange !important;
+    font-size: 18px;
+}
+
+.border {
+    width: 40px;
+    height: 1px;
+    background: orange;
+    display: block;
+    margin: 8px auto;
+}
+
+.card:hover{
+    border: 1px solid rgb(255, 128, 0);
+}
+
+.chef{
+    height: 30%;
+    display: flex;
+    border-radius: 20px;
+    padding: 10px 15px;
+    gap: 20px;
+}
+
+.chef-left{
+    width: 25%;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.chef-left img{
+    height: 100%;
+    width: 100%;
+}
+
+.chef-right {
+    width: 75%;
+    background: #111;  
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px 20px;
+}
+
+.special-tag {
+    color: orange;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+
+.chef-right h2 {
+    font-size: 30px;
+
+}
+
+.chef-right button {
+    background-color: transparent;
+    border: 1px solid orange;
+    width: 20%; 
+    color: orange;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.chef-right button:hover {
+    background: orange;
+    color: black;
+    cursor: pointer;
+}
+
+.chef-right p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+footer {
+    height: 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    border-top: 1px solid #333;
+    font-size: 13px;
+    color: #aaa;
+}
+
+.footer-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-links span {
+    cursor: pointer;
+}
+
+.footer-links span:hover {
+    color: orange;
+}
+
+.dot {
+    color: orange;
+}
+
+.footer-social {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icons img {
+    height: 22px;
+    width: 22px;
+    border: 1px solid #444;
+    border-radius: 50%;
+    padding: 3px;
+    cursor: pointer;
+}
+
+.social-icons img:hover {
+    border-color: orange;
+}
